@@ -1,3 +1,12 @@
+<p align='center'><img src='docs/brand/banner.svg' alt='Digital work portfolio banner' width='100%'></p>
+<p align='center'><img src='docs/brand/mark.svg' alt='Digital work portfolio mark' width='52'></p>
+
+## Live-site screenshot
+
+![Homepage captured from https://augak.github.io/Kastine-Augak-web/ on 2026-12-16](docs/screenshots/screenshot_4e464e3c.png)
+
+<sub>Genuine browser capture of the public page at https://augak.github.io/Kastine-Augak-web/, captured 2026-12-16. It documents appearance only, not a build or deployment artifact.</sub>
+
 # Kastine Augak Portfolio
 
 A static, mobile-first portfolio website for GitHub Pages and Netlify.
